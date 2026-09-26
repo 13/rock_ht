@@ -1,0 +1,796 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SettingsPage > hides the notifications card when unsupported 1`] = `
+"<header class="sticky top-0 z-30 flex h-14 items-center border-b border-border bg-background/80 backdrop-blur-md px-6">
+<div class="flex-1 flex items-center gap-2">
+<div>
+<h1 class="font-semibold text-foreground">Settings</h1>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="hidden sm:block text-xs text-muted-foreground mr-2">May 17, 2026</span>
+<button class="h-9 w-9 inline-flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors duration-150" aria-label="Change theme" type="button" id="radix-_R_19_" aria-haspopup="menu" aria-expanded="false" data-state="closed">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette h-4 w-4">
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor">
+</circle>
+<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+</path>
+</svg>
+</button>
+</div>
+</header>
+<div class="p-6 max-w-lg mx-auto space-y-6">
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Account</h3>
+<p class="text-sm text-muted-foreground">Your account details</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-secondary/50">
+<div class="h-9 w-9 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="text-sm font-semibold text-primary">R</span>
+</div>
+<div>
+<p class="text-sm font-medium text-foreground">rocky@example.com</p>
+<p class="text-xs text-muted-foreground">Member since 1/15/2026</p>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-destructive text-destructive-foreground hover:bg-destructive/90 h-8 px-3 text-xs">Sign out</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card h-4 w-4 text-muted-foreground">
+<rect width="20" height="14" x="2" y="5" rx="2">
+</rect>
+<line x1="2" x2="22" y1="10" y2="10">
+</line>
+</svg>
+<h3 class="font-semibold tracking-tight text-foreground text-base">Plan &amp; Billing</h3>
+</div>
+<p class="text-sm text-muted-foreground">Manage your subscription</p>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-medium capitalize">free</span>
+</div>
+<p class="text-xs text-muted-foreground mt-0.5">5 habits · No AI features</p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-primary text-primary-foreground hover:opacity-90 shadow-sm h-8 px-3 text-xs">Upgrade to Pro</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Data</h3>
+<p class="text-sm text-muted-foreground">Export all your habits and history, or import a previous backup</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex gap-2">
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="7 10 12 15 17 10">
+</polyline>
+<line x1="12" x2="12" y1="15" y2="3">
+</line>
+</svg>Export JSON</button>
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="17 8 12 3 7 8">
+</polyline>
+<line x1="12" x2="12" y1="3" y2="15">
+</line>
+</svg>Import JSON</button>
+<input type="file" accept=".json,application/json" class="hidden"/>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Localization</h3>
+<p class="text-sm text-muted-foreground">Time and date display preferences</p>
+</div>
+<div class="p-5 space-y-5">
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Time format</p>
+<div class="flex gap-2">
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">12-hour</span>
+<span class="text-xs opacity-70">9:30 AM</span>
+</button>
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">24-hour</span>
+<span class="text-xs opacity-70">09:30</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Date format</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">MM/DD/YYYY</span>
+<span class="text-xs opacity-70">05/17/2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">DD.MM.YYYY</span>
+<span class="text-xs opacity-70">17.05.2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">YYYY-MM-DD</span>
+<span class="text-xs opacity-70">2026-05-17</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">D MMM YYYY</span>
+<span class="text-xs opacity-70">17 May 2026</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Theme</h3>
+<p class="text-sm text-muted-foreground">Choose your visual style</p>
+</div>
+<div class="p-5">
+<div class="grid grid-cols-5 gap-2">
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-white border border-zinc-200">
+</div>
+<span class="text-xs text-muted-foreground">Light</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent ring-2 ring-primary">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-zinc-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" style="color:#fafafa">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>
+</div>
+<span class="text-xs text-muted-foreground">Dark</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-black">
+</div>
+<span class="text-xs text-muted-foreground">Midnight</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-emerald-950">
+</div>
+<span class="text-xs text-muted-foreground">Forest</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-orange-950">
+</div>
+<span class="text-xs text-muted-foreground">Sunset</span>
+</button>
+</div>
+</div>
+</div>
+</div>"
+`;
+
+exports[`SettingsPage > renders blocked notifications 1`] = `
+"<header class="sticky top-0 z-30 flex h-14 items-center border-b border-border bg-background/80 backdrop-blur-md px-6">
+<div class="flex-1 flex items-center gap-2">
+<div>
+<h1 class="font-semibold text-foreground">Settings</h1>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="hidden sm:block text-xs text-muted-foreground mr-2">May 17, 2026</span>
+<button class="h-9 w-9 inline-flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors duration-150" aria-label="Change theme" type="button" id="radix-_R_19_" aria-haspopup="menu" aria-expanded="false" data-state="closed">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette h-4 w-4">
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor">
+</circle>
+<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+</path>
+</svg>
+</button>
+</div>
+</header>
+<div class="p-6 max-w-lg mx-auto space-y-6">
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Account</h3>
+<p class="text-sm text-muted-foreground">Your account details</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-secondary/50">
+<div class="h-9 w-9 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="text-sm font-semibold text-primary">R</span>
+</div>
+<div>
+<p class="text-sm font-medium text-foreground">rocky@example.com</p>
+<p class="text-xs text-muted-foreground">Member since 1/15/2026</p>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-destructive text-destructive-foreground hover:bg-destructive/90 h-8 px-3 text-xs">Sign out</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card h-4 w-4 text-muted-foreground">
+<rect width="20" height="14" x="2" y="5" rx="2">
+</rect>
+<line x1="2" x2="22" y1="10" y2="10">
+</line>
+</svg>
+<h3 class="font-semibold tracking-tight text-foreground text-base">Plan &amp; Billing</h3>
+</div>
+<p class="text-sm text-muted-foreground">Manage your subscription</p>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-medium capitalize">free</span>
+</div>
+<p class="text-xs text-muted-foreground mt-0.5">5 habits · No AI features</p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-primary text-primary-foreground hover:opacity-90 shadow-sm h-8 px-3 text-xs">Upgrade to Pro</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Data</h3>
+<p class="text-sm text-muted-foreground">Export all your habits and history, or import a previous backup</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex gap-2">
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="7 10 12 15 17 10">
+</polyline>
+<line x1="12" x2="12" y1="15" y2="3">
+</line>
+</svg>Export JSON</button>
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="17 8 12 3 7 8">
+</polyline>
+<line x1="12" x2="12" y1="3" y2="15">
+</line>
+</svg>Import JSON</button>
+<input type="file" accept=".json,application/json" class="hidden"/>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Notifications</h3>
+<p class="text-sm text-muted-foreground">Receive browser alerts when a habit reminder is due</p>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-destructive/10 border border-destructive/20">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-off h-4 w-4 text-destructive shrink-0">
+<path d="M10.268 21a2 2 0 0 0 3.464 0">
+</path>
+<path d="M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742">
+</path>
+<path d="m2 2 20 20">
+</path>
+<path d="M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05">
+</path>
+</svg>
+<div>
+<p class="text-sm font-medium text-foreground">Notifications blocked</p>
+<p class="text-xs text-muted-foreground mt-0.5">Allow notifications in your browser settings to enable reminders.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Localization</h3>
+<p class="text-sm text-muted-foreground">Time and date display preferences</p>
+</div>
+<div class="p-5 space-y-5">
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Time format</p>
+<div class="flex gap-2">
+<button disabled="" class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">12-hour</span>
+<span class="text-xs opacity-70">9:30 AM</span>
+</button>
+<button disabled="" class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">24-hour</span>
+<span class="text-xs opacity-70">09:30</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Date format</p>
+<div class="grid grid-cols-2 gap-2">
+<button disabled="" class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">MM/DD/YYYY</span>
+<span class="text-xs opacity-70">05/17/2026</span>
+</button>
+<button disabled="" class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">DD.MM.YYYY</span>
+<span class="text-xs opacity-70">17.05.2026</span>
+</button>
+<button disabled="" class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">YYYY-MM-DD</span>
+<span class="text-xs opacity-70">2026-05-17</span>
+</button>
+<button disabled="" class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">D MMM YYYY</span>
+<span class="text-xs opacity-70">17 May 2026</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Theme</h3>
+<p class="text-sm text-muted-foreground">Choose your visual style</p>
+</div>
+<div class="p-5">
+<div class="grid grid-cols-5 gap-2">
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-white border border-zinc-200">
+</div>
+<span class="text-xs text-muted-foreground">Light</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent ring-2 ring-primary">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-zinc-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" style="color:#fafafa">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>
+</div>
+<span class="text-xs text-muted-foreground">Dark</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-black">
+</div>
+<span class="text-xs text-muted-foreground">Midnight</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-emerald-950">
+</div>
+<span class="text-xs text-muted-foreground">Forest</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-orange-950">
+</div>
+<span class="text-xs text-muted-foreground">Sunset</span>
+</button>
+</div>
+</div>
+</div>
+</div>"
+`;
+
+exports[`SettingsPage > renders every section for a free user with notifications not yet requested 1`] = `
+"<header class="sticky top-0 z-30 flex h-14 items-center border-b border-border bg-background/80 backdrop-blur-md px-6">
+<div class="flex-1 flex items-center gap-2">
+<div>
+<h1 class="font-semibold text-foreground">Settings</h1>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="hidden sm:block text-xs text-muted-foreground mr-2">May 17, 2026</span>
+<button class="h-9 w-9 inline-flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors duration-150" aria-label="Change theme" type="button" id="radix-_R_19_" aria-haspopup="menu" aria-expanded="false" data-state="closed">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette h-4 w-4">
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor">
+</circle>
+<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+</path>
+</svg>
+</button>
+</div>
+</header>
+<div class="p-6 max-w-lg mx-auto space-y-6">
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Account</h3>
+<p class="text-sm text-muted-foreground">Your account details</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-secondary/50">
+<div class="h-9 w-9 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="text-sm font-semibold text-primary">R</span>
+</div>
+<div>
+<p class="text-sm font-medium text-foreground">rocky@example.com</p>
+<p class="text-xs text-muted-foreground">Member since 1/15/2026</p>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-destructive text-destructive-foreground hover:bg-destructive/90 h-8 px-3 text-xs">Sign out</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card h-4 w-4 text-muted-foreground">
+<rect width="20" height="14" x="2" y="5" rx="2">
+</rect>
+<line x1="2" x2="22" y1="10" y2="10">
+</line>
+</svg>
+<h3 class="font-semibold tracking-tight text-foreground text-base">Plan &amp; Billing</h3>
+</div>
+<p class="text-sm text-muted-foreground">Manage your subscription</p>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-medium capitalize">free</span>
+</div>
+<p class="text-xs text-muted-foreground mt-0.5">5 habits · No AI features</p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-primary text-primary-foreground hover:opacity-90 shadow-sm h-8 px-3 text-xs">Upgrade to Pro</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Data</h3>
+<p class="text-sm text-muted-foreground">Export all your habits and history, or import a previous backup</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex gap-2">
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="7 10 12 15 17 10">
+</polyline>
+<line x1="12" x2="12" y1="15" y2="3">
+</line>
+</svg>Export JSON</button>
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="17 8 12 3 7 8">
+</polyline>
+<line x1="12" x2="12" y1="3" y2="15">
+</line>
+</svg>Import JSON</button>
+<input type="file" accept=".json,application/json" class="hidden"/>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Notifications</h3>
+<p class="text-sm text-muted-foreground">Receive browser alerts when a habit reminder is due</p>
+</div>
+<div class="p-5">
+<div class="space-y-3">
+<p class="text-sm text-muted-foreground">Enable browser notifications to get reminded when it’s time for a habit.</p>
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-primary text-primary-foreground hover:opacity-90 shadow-sm h-10 px-4 gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell h-4 w-4">
+<path d="M10.268 21a2 2 0 0 0 3.464 0">
+</path>
+<path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326">
+</path>
+</svg>Enable notifications</button>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Localization</h3>
+<p class="text-sm text-muted-foreground">Time and date display preferences</p>
+</div>
+<div class="p-5 space-y-5">
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Time format</p>
+<div class="flex gap-2">
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">12-hour</span>
+<span class="text-xs opacity-70">9:30 AM</span>
+</button>
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">24-hour</span>
+<span class="text-xs opacity-70">09:30</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Date format</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">MM/DD/YYYY</span>
+<span class="text-xs opacity-70">05/17/2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">DD.MM.YYYY</span>
+<span class="text-xs opacity-70">17.05.2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">YYYY-MM-DD</span>
+<span class="text-xs opacity-70">2026-05-17</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">D MMM YYYY</span>
+<span class="text-xs opacity-70">17 May 2026</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Theme</h3>
+<p class="text-sm text-muted-foreground">Choose your visual style</p>
+</div>
+<div class="p-5">
+<div class="grid grid-cols-5 gap-2">
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-white border border-zinc-200">
+</div>
+<span class="text-xs text-muted-foreground">Light</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent ring-2 ring-primary">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-zinc-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" style="color:#fafafa">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>
+</div>
+<span class="text-xs text-muted-foreground">Dark</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-black">
+</div>
+<span class="text-xs text-muted-foreground">Midnight</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-emerald-950">
+</div>
+<span class="text-xs text-muted-foreground">Forest</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-orange-950">
+</div>
+<span class="text-xs text-muted-foreground">Sunset</span>
+</button>
+</div>
+</div>
+</div>
+</div>"
+`;
+
+exports[`SettingsPage > renders the pro plan, granted notifications and saved preferences 1`] = `
+"<header class="sticky top-0 z-30 flex h-14 items-center border-b border-border bg-background/80 backdrop-blur-md px-6">
+<div class="flex-1 flex items-center gap-2">
+<div>
+<h1 class="font-semibold text-foreground">Settings</h1>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="hidden sm:block text-xs text-muted-foreground mr-2">May 17, 2026</span>
+<button class="h-9 w-9 inline-flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors duration-150" aria-label="Change theme" type="button" id="radix-_R_19_" aria-haspopup="menu" aria-expanded="false" data-state="closed">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette h-4 w-4">
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor">
+</circle>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor">
+</circle>
+<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+</path>
+</svg>
+</button>
+</div>
+</header>
+<div class="p-6 max-w-lg mx-auto space-y-6">
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Account</h3>
+<p class="text-sm text-muted-foreground">Your account details</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-secondary/50">
+<div class="h-9 w-9 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="text-sm font-semibold text-primary">R</span>
+</div>
+<div>
+<p class="text-sm font-medium text-foreground">rocky@example.com</p>
+<p class="text-xs text-muted-foreground">Member since 1/15/2026</p>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring bg-destructive text-destructive-foreground hover:bg-destructive/90 h-8 px-3 text-xs">Sign out</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card h-4 w-4 text-muted-foreground">
+<rect width="20" height="14" x="2" y="5" rx="2">
+</rect>
+<line x1="2" x2="22" y1="10" y2="10">
+</line>
+</svg>
+<h3 class="font-semibold tracking-tight text-foreground text-base">Plan &amp; Billing</h3>
+</div>
+<p class="text-sm text-muted-foreground">Manage your subscription</p>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-medium capitalize">pro</span>
+<span class="inline-flex items-center gap-1 text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-full font-medium">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3 w-3">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+</path>
+<path d="M20 3v4">
+</path>
+<path d="M22 5h-4">
+</path>
+<path d="M4 17v2">
+</path>
+<path d="M5 18H3">
+</path>
+</svg> Pro</span>
+</div>
+<p class="text-xs text-muted-foreground mt-0.5">Renews 6/17/2026</p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-8 px-3 text-xs">Manage billing</button>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Data</h3>
+<p class="text-sm text-muted-foreground">Export all your habits and history, or import a previous backup</p>
+</div>
+<div class="p-5 space-y-3">
+<div class="flex gap-2">
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="7 10 12 15 17 10">
+</polyline>
+<line x1="12" x2="12" y1="15" y2="3">
+</line>
+</svg>Export JSON</button>
+<button class="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring border border-border bg-transparent hover:bg-accent hover:text-accent-foreground h-10 px-4 gap-2 flex-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+</path>
+<polyline points="17 8 12 3 7 8">
+</polyline>
+<line x1="12" x2="12" y1="3" y2="15">
+</line>
+</svg>Import JSON</button>
+<input type="file" accept=".json,application/json" class="hidden"/>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Notifications</h3>
+<p class="text-sm text-muted-foreground">Receive browser alerts when a habit reminder is due</p>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-green-500/10 border border-green-500/20">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell h-4 w-4 text-green-500 shrink-0">
+<path d="M10.268 21a2 2 0 0 0 3.464 0">
+</path>
+<path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326">
+</path>
+</svg>
+<div>
+<p class="text-sm font-medium text-foreground">Notifications enabled</p>
+<p class="text-xs text-muted-foreground mt-0.5">You’ll receive reminders for habits with a set reminder time.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Localization</h3>
+<p class="text-sm text-muted-foreground">Time and date display preferences</p>
+</div>
+<div class="p-5 space-y-5">
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Time format</p>
+<div class="flex gap-2">
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">12-hour</span>
+<span class="text-xs opacity-70">9:30 AM</span>
+</button>
+<button class="flex-1 flex flex-col items-center gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">24-hour</span>
+<span class="text-xs opacity-70">09:30</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<p class="text-sm font-medium text-foreground">Date format</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">MM/DD/YYYY</span>
+<span class="text-xs opacity-70">05/17/2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">DD.MM.YYYY</span>
+<span class="text-xs opacity-70">17.05.2026</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-primary bg-primary/10 text-primary font-medium">
+<span class="font-semibold">YYYY-MM-DD</span>
+<span class="text-xs opacity-70">2026-05-17</span>
+</button>
+<button class="flex flex-col items-start gap-0.5 py-2.5 px-3 rounded-xl border transition-all text-sm disabled:opacity-50 border-border bg-secondary/40 text-muted-foreground hover:bg-accent">
+<span class="font-semibold">D MMM YYYY</span>
+<span class="text-xs opacity-70">17 May 2026</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border border-border bg-card text-card-foreground shadow-sm">
+<div class="flex flex-col gap-1.5 p-5 pb-0">
+<h3 class="font-semibold leading-tight tracking-tight text-foreground">Theme</h3>
+<p class="text-sm text-muted-foreground">Choose your visual style</p>
+</div>
+<div class="p-5">
+<div class="grid grid-cols-5 gap-2">
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-white border border-zinc-200">
+</div>
+<span class="text-xs text-muted-foreground">Light</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-zinc-950">
+</div>
+<span class="text-xs text-muted-foreground">Dark</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-black">
+</div>
+<span class="text-xs text-muted-foreground">Midnight</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent ring-2 ring-primary">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-emerald-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" style="color:#d1fae5">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>
+</div>
+<span class="text-xs text-muted-foreground">Forest</span>
+</button>
+<button class="relative flex flex-col items-center gap-2 p-2 rounded-xl transition-all hover:bg-accent">
+<div class="h-10 w-full rounded-lg flex items-center justify-center bg-orange-950">
+</div>
+<span class="text-xs text-muted-foreground">Sunset</span>
+</button>
+</div>
+</div>
+</div>
+</div>"
+`;
