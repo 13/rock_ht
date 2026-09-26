@@ -37,6 +37,7 @@
   },
   "packageManager": "npm@11.0.0",
   "allowScripts": {
-    "better-sqlite3@12.11.1": true
+    "better-sqlite3@12.11.1": true,
+    "unrs-resolver@1.11.1": true
   }
 }
