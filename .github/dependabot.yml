@@ -1,0 +1,45 @@
+version: 2
+
+updates:
+  # npm workspaces (root lockfile covers apps/* and packages/*)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        applies-to: version-updates
+        update-types: ["minor", "patch"]
+      npm-major:
+        applies-to: version-updates
+        update-types: ["major"]
+    ignore:
+      # Expo SDK upgrades (and the React/React Native versions it pins) are
+      # done deliberately via `npx expo install --fix`, which resolves the
+      # whole compatible set at once. A Dependabot major bump of any one of
+      # these packages on its own would fight that process and likely
+      # produce an unbuildable apps/mobile, so majors are left to the manual
+      # Expo upgrade flow. Minor/patch bumps are still picked up above.
+      - dependency-name: "expo"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "expo-*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@expo/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react-native"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react-dom"
+        update-types: ["version-update:semver-major"]
+
+  # GitHub Actions used across .github/workflows/*.yml
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns: ["*"]
