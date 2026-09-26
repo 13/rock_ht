@@ -59,10 +59,35 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      # Caches ~/.gradle/caches and the Gradle build cache. Writes are
+      # enabled only for runs on the repo's default branch (the gradle/actions
+      # default); this workflow only runs on tag pushes and workflow_dispatch,
+      # so in practice the cache is populated by a workflow_dispatch run on
+      # the default branch and read (not written) by tag-triggered releases.
+      # That's the intended, documented behavior - no cache-read-only input
+      # needed here.
       - uses: gradle/actions/setup-gradle@748248ddd2a24f49513d8f472f81c3a07d4d50e1 # v4.4.4
 
       - name: Install dependencies
         run: npm ci
+
+      # build-apk.sh always reruns :app:createBundleReleaseJsAndAssets (see
+      # its comment on that line), so Gradle's own task-output cache never
+      # covers the JS bundle step - Metro's own transform/haste caches are
+      # what make that rerun fast. Metro (via metro-config's default
+      # cacheStores) and metro-file-map both key their on-disk caches under
+      # os.tmpdir(), i.e. /tmp on GitHub-hosted Linux runners (TMPDIR is
+      # unset there), not apps/mobile/node_modules/.cache - that path is
+      # never written by this build, so it isn't cached.
+      - name: Cache Metro transform cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            /tmp/metro-cache
+            /tmp/metro-file-map-*
+          key: metro-${{ runner.os }}-${{ hashFiles('package-lock.json', 'apps/mobile/**', '!apps/mobile/node_modules/**', '!apps/mobile/android/**', '!apps/mobile/.expo/**', '!apps/mobile/.turbo/**') }}
+          restore-keys: |
+            metro-${{ runner.os }}-
 
       - name: Test version derivation
         run: scripts/test-apk-version.sh
