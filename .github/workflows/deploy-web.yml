@@ -29,7 +29,7 @@ jobs:
       digest-selfhost: ${{ steps.push-selfhost.outputs.digest }}
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       # Without the Supabase secrets the image is still built: it is the self-hosted sync server
       # (docker-compose.selfhost.yml), with web login disabled.
@@ -43,7 +43,7 @@ jobs:
           fi
 
       - name: Log in to GitHub Container Registry
-        uses: docker/login-action@v3
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3.7.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
@@ -51,7 +51,7 @@ jobs:
 
       - name: Extract image metadata
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5.10.0
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           tags: |
@@ -61,11 +61,11 @@ jobs:
             type=sha,prefix=sha-,format=short
 
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3.12.0
 
       - name: Build and push
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6.19.2
         with:
           context: .
           file: apps/web/Dockerfile
@@ -86,7 +86,7 @@ jobs:
       # "selfhost-sha-<hash>" naming so both variants can live in the same GHCR package.
       - name: Extract self-host image metadata
         id: meta-selfhost
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5.10.0
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           tags: |
@@ -104,7 +104,7 @@ jobs:
 
       - name: Build and push (self-host, no Supabase build-args)
         id: push-selfhost
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6.19.2
         with:
           context: .
           file: apps/web/Dockerfile
@@ -115,13 +115,17 @@ jobs:
           cache-to: type=gha,mode=max
 
   # ── Optional: uncomment and configure for your hosting platform ────────────
+  # These two steps are left unpinned: railwayapp/railway-cli-action does not
+  # currently resolve to a real repo (checked via `gh api`), and
+  # superfly/flyctl-actions/setup-flyctl@master tracks a branch, not a
+  # release. Pin both to a commit SHA when actually wiring one of these up.
   #
   # deploy-railway:
   #   name: Deploy to Railway
   #   needs: build-and-push
   #   runs-on: ubuntu-latest
   #   steps:
-  #     - uses: actions/checkout@v4
+  #     - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
   #     - uses: railwayapp/railway-cli-action@v1
   #       with:
   #         railway-token: ${{ secrets.RAILWAY_TOKEN }}
@@ -132,7 +136,7 @@ jobs:
   #   needs: build-and-push
   #   runs-on: ubuntu-latest
   #   steps:
-  #     - uses: actions/checkout@v4
+  #     - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
   #     - uses: superfly/flyctl-actions/setup-flyctl@master
   #     - run: flyctl deploy --remote-only --image ${{ needs.build-and-push.outputs.image }}
   #       env:
