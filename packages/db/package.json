@@ -15,8 +15,8 @@
   "dependencies": {
     "@rock_ht/sync": "*",
     "@rock_ht/utils": "*",
-    "@supabase/supabase-js": "^2.47.2",
-    "date-fns": "^4.1.0"
+    "@supabase/supabase-js": "^2.120.0",
+    "date-fns": "^4.4.0"
   },
   "devDependencies": {
     "@rock_ht/types": "*",

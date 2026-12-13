@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "date-fns": "^4.1.0"
+    "date-fns": "^4.4.0"
   },
   "devDependencies": {
     "@rock_ht/types": "*",
