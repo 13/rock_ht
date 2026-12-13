@@ -9,10 +9,10 @@
     "type-check": "tsc --noEmit",
     "test": "vitest run"
   },
-  "dependencies": { "uuid": "^11.1.0" },
+  "dependencies": { "uuid": "^14.0.3" },
   "devDependencies": {
     "@rock_ht/types": "*",
-    "typescript": "^5.7.2",
-    "vitest": "^3.2.7"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
